@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GREEN EARTH</title>
+    <!--deisyUI-->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <!--tailwind css-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header class="bg-green-800 sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div>
+                <p class="text-white font-bold text-2xl">Green Earth</p>
+            </div>
+            <div class="md:flex space-x-8">
+                <a href="" class="text-white font-bold text-xl">About</a>
+                <a href="" class="text-white font-bold text-xl">Gallery</a>
+                <a href="" class="text-white font-bold text-xl">Plant a Tree</a>
+            </div>
+            <div>
+                <button class="text-green-800 bg-yellow-500 font-bold py-2 px-6 rounded-full">Plant a Tree</button>
+            </div>
+
+        </nav>
+    </header>
+    <main>
+        <!--hero section-->
+        <section class="bg-[#E0F2E9] relative overflow-hidden">
+            <div class="container mx-auto px-4 py-16 md:py-24 flex flex-col items-center text-center relative z-10">
+                <h1 class="text-3xl font-bold mb-5 ">Plant a Tree, Grow a Future</h1>
+                <p class="text-gray-500 mb-5">Join our mission to plant 1 million trees and make the Earth greener for future generations.</p>
+                <button class="text-green-800 bg-yellow-500 font-bold py-2 px-6 rounded-full">Get Involved</button>
+            </div>
+             
+            <div class="absolute top-0 left-0 -translate-x-1/3 md:-translate-x-1/4" aria-hidden="true">
+                <img src="assets/hero-leaf1.png" alt="" class="w-1/2 md:w-auto opacity-50 md:opacity-100">
+            </div>
+            <div class="absolute top-0 right-0 translate-x-1/3 md:translate-x-1/4" aria-hidden="true">
+                <img src="assets/hero-leaf2.png" alt="" class="w-1/2 md:w-auto opacity-50 md:opacity-100">
+            </div>
+        </section>
+
+
+
+        <!--campaign section-->
+        <section class="bg-green-50 py-12 md:py-20">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">About the Campaign</h2>
+                <div class="flex flex-col md:flex-row items-center gap-4 md:gap-6">
+                    <div class="w-full md:w-1/2">
+                        <img src="assets/about.png" alt="">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                         <p class="text-gray-600 mb-6">Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since our start, we’ve planted over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats for wildlife, and combat global warming.</p>
+                         <ul class="list-disc list-inside text-gray-700 space-y-2">
+                            <li>Restoration of natural habitats</li>
+                            <li>Improvement of air quality</li>
+                            <li>Support for local communities</li>
+                         </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!--Impact section-->
+        <section class="bg-blue-100 py-12 md:py-20">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Our Impact</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg p-8">
+                        <p class="text-4xl font-bold text-green-800">500K+</p>
+                        <p class="text-gray-500 mt-2">Trees Planted</p>
+                    </div>
+                      <div class="bg-white rounded-lg shadow-lg p-8">
+                        <p class="text-4xl font-bold text-green-800">120+</p>
+                        <p class="text-gray-500 mt-2">Communities Involved</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg p-8">
+                        <p class="text-4xl font-bold text-green-800">30+</p>
+                        <p class="text-gray-500 mt-2">Countries Reached</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+
+    <!--plant tree section-->
+    <footer class="bg-green-700">
+        <div class="container mx-auto px-4 py-12 md:py-20 text-center text-white">
+            <h2 class="text-4xl font-bold text-white mb-8">Plant a Tree Today</h2>
+            <div class="max-w-2xl mx-auto bg-green-800 bg-opacity-50 p-8 rounded-lg">
+               <form>
+                <div class="space-y-4">
+                  <input type="text" placeholder="Your Name" class="w-full p-3 rounded-md bg-white text-gray-800 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#F9C20A]" name="" id="">
+                  <input type="email" placeholder="Your Email Address" class="w-full p-3 rounded-md bg-white text-gray-800 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#F9C20A]" name="" id="">
+                    <select class="select w-full p-3 rounded-md bg-white text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#F9C20A]">
+                      <option>Number of Trees</option>
+                      <option>1 Trees</option>
+                      <option>5 Trees</option>
+                      <option>10 Trees</option>
+                      <option>20 Trees</option>
+                      </select>
+             <button class="text-green-800 bg-yellow-500 font-bold py-2 px-6 rounded-full w-full ">Donate Now</button>
+                </div>
+               </form>
+            </div>
+        </div>
+
+        <div class="bg-green-900 bg-opacity-50 py-4">
+            <p class="text-center text-gray-400 text-sm">© 2025 Green Earth. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+    
+    <script src="scripts/main.js"></script>
+</body>
+</html>
