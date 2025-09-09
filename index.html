@@ -1,14 +1,27 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GREEN EARTH</title>
-    <!--deisyUI-->
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-    <!--tailwind css-->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.2/dist/full.min.css" rel="stylesheet" type="text/css" />
+      <script src="https://cdn.tailwindcss.com"></script>
+         <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-green': '#1E6A52',
+                        'primary-yellow': '#F9C20A',
+                        'light-green-bg': '#F0FDF4',
+                    }
+                }
+            }
+        }
+    </script>
+
 </head>
 <body>
     <header class="bg-green-800 sticky top-0 z-50">
@@ -47,7 +60,7 @@
 
 
          <!--choose tree section-->     
-        <section class="bg-green-50 py-12 md:py-20">
+        <section id="gallery" class="bg-green-50 py-12 md:py-20">
         <div class="container mx-auto px-4 flex flex-cols lg:flex-row gap-8">
                 <aside>
                     <h3 class="text-2xl md:text-3xl font-bold text-center mb-8">Categories</h3>
@@ -62,7 +75,7 @@
                     <span class="loading loading-dots loading-xl"></span>
                 </div>
 
-                <div id="plant-container" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div id="plant-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
                 </div>
             </div>
@@ -87,7 +100,7 @@
 
 
         <!--campaign section-->
-        <section class="bg-green-50 py-12 md:py-20">
+        <section id="about" class="bg-green-50 py-12 md:py-20">
             <div class="container mx-auto px-4">
                 <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">About the Campaign</h2>
                 <div class="flex flex-col md:flex-row items-center gap-4 md:gap-6">
@@ -134,7 +147,7 @@
 
 
     <!--plant tree section-->
-    <footer class="bg-green-700">
+    <footer id="donate" class="bg-green-700">
         <div class="container mx-auto px-4 py-12 md:py-20 text-center text-white">
             <h2 class="text-4xl font-bold text-white mb-8">Plant a Tree Today</h2>
             <div class="max-w-2xl mx-auto bg-green-800 bg-opacity-50 p-8 rounded-lg">
